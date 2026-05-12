@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>病院会話アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>病院会話トレーニング</h1>
+    <div class="category-buttons">
+  <button onclick="setCategory('hospital')">🏥 病院</button>
+  <button onclick="setCategory('pharmacy')">💊 薬局</button>
+</div>
+
+    <div class="card">
+      <h2>問題</h2>
+
+      <p class="doctor">👩 びょういんの人</p>
+      <p id="roleText">あなたは かんじゃです。</p>
+      <p id="question"></p>
+
+      <p class="me">🧑 あなた</p>
+      <input type="text" id="answer" placeholder="ここに入力">
+
+      <button onclick="speakQuestion()">🔊 きく</button>
+      <button onclick="checkAnswer()">答え合わせ</button>
+      <button onclick="newQuestion()">つぎへ</button>
+
+      <p id="result"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
